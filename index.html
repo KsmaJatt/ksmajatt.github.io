@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KsmaJatt — Portofolio</title>
+<meta name="description" content="Portofolio KsmaJatt: data science, machine learning, dan analisis pasar saham.">
+<style>
+  :root {
+    --bg: #fafaf7; --fg: #1c1c1a; --muted: #5f5f58; --card: #ffffff;
+    --line: #e4e3dc; --accent: #0f6e56;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141413; --fg: #ecece6; --muted: #a3a39a; --card: #1e1e1c; --line: #2f2f2c; --accent: #4fbf9f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 64px 24px; }
+  header h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 8px; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--muted); font-size: 1.125rem; max-width: 60ch; }
+  h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 56px 0 16px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 16px 0 0; list-style: none; }
+  .tags li { border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; font-size: 0.875rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+  .card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px; color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+  .card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-2px); }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
+  .card span { font-size: 0.8rem; color: var(--accent); }
+  a { color: var(--accent); }
+  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>KsmaJatt</h1>
+    <p>Mahasiswa yang suka data science, machine learning, dan analisis pasar saham.</p>
+  </header>
+
+  <section aria-labelledby="tentang">
+    <h2 id="tentang">Tentang</h2>
+    <p>Saya senang mengolah data menjadi insight, mulai dari membersihkan data mentah, membangun model machine learning, sampai membuat alat bantu untuk membaca pergerakan pasar saham Indonesia. Kebanyakan project saya dikerjakan dengan Python dan Jupyter Notebook.</p>
+    <ul class="tags" aria-label="Tech stack">
+      <li>Python</li><li>Jupyter</li><li>pandas</li><li>scikit-learn</li><li>Streamlit</li><li>Git</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="project">
+    <h2 id="project">Project</h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/KsmaJatt/Idx-scaner">
+        <h3>Idx-scaner</h3><p>Scanner saham Bursa Efek Indonesia (IDX).</p><span>Python</span></a>
+      <a class="card" href="https://github.com/KsmaJatt/whale-signal">
+        <h3>whale-signal</h3><p>Analisis sinyal pergerakan "whale" di pasar.</p><span>Jupyter Notebook</span></a>
+      <a class="card" href="https://github.com/KsmaJatt/Projek-KA-">
+        <h3>Prediksi Miliarder Forbes</h3><p>Self-made vs warisan keluarga pada miliarder Forbes 2024 dengan Random Forest.</p><span>Jupyter Notebook</span></a>
+      <a class="card" href="https://github.com/KsmaJatt/Projek-Data-Wrangling-Kel-12">
+        <h3>Data Wrangling</h3><p>Pembersihan dan pengolahan data mentah menjadi siap analisis.</p><span>Jupyter Notebook</span></a>
+      <a class="card" href="https://github.com/KsmaJatt/Converter-PDF-and-Word">
+        <h3>Converter PDF &amp; Word</h3><p>Alat konversi file PDF ↔ Word.</p><span>Python</span></a>
+      <a class="card" href="https://github.com/KsmaJatt/Projek-Teknik-Optimasi">
+        <h3>Teknik Optimasi</h3><p>Penerapan teknik optimasi dengan Python.</p><span>Python</span></a>
+    </div>
+  </section>
+
+  <footer>
+    Lihat semua project di <a href="https://github.com/KsmaJatt">github.com/KsmaJatt</a>
+  </footer>
+</main>
+</body>
+</html>
